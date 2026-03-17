@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(forge install OpenZeppelin/openzeppelin-contracts --no-commit)",
+      "Bash(forge install OpenZeppelin/openzeppelin-contracts)",
+      "Bash(forge build)",
+      "Bash(forge test -vvv)"
+    ]
+  }
+}
